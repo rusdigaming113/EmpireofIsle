@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Turn-Based Battle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Turn-Based Battle</h1>
+
+    <div id="game-container">
+        <div id="enemy-arena">
+            <div id="enemy-ui">
+                <h2 id="enemy-name">Goblin</h2>
+                <div class="stat-bar">
+                    <div class="bar-label">HP</div>
+                    <div class="bar-container">
+                        <div class="bar" id="enemy-hp-bar"></div>
+                    </div>
+                    <span id="enemy-hp-text">100/100</span>
+                </div>
+                <div class="stat-bar">
+                    <div class="bar-label">Mana</div>
+                    <div class="bar-container">
+                        <div class="bar" id="enemy-mana-bar"></div>
+                    </div>
+                    <span id="enemy-mana-text">30/30</span>
+                </div>
+                <div class="stat-bar">
+                    <div class="bar-label">Stamina</div>
+                    <div class="bar-container">
+                        <div class="bar" id="enemy-stamina-bar"></div>
+                    </div>
+                    <span id="enemy-stamina-text">40/40</span>
+                </div>
+            </div>
+            <div id="enemy-sprite">
+                <img id="enemy-image" src="img/Goblin_idle.gif" alt="Musuh">
+                
+            </div>
+        </div>
+
+        <div id="player-arena">
+            <div id="player-ui">
+                <h2>Player</h2>
+                <div class="stat-bar">
+                    <div class="bar-label">HP</div>
+                    <div class="bar-container">
+                        <div class="bar" id="player-hp-bar"></div>
+                    </div>
+                    <span id="player-hp-text">100/100</span>
+                </div>
+                <div class="stat-bar">
+                    <div class="bar-label">Mana</div>
+                    <div class="bar-container">
+                        <div class="bar" id="player-mana-bar"></div>
+                    </div>
+                    <span id="player-mana-text">50/50</span>
+                </div>
+                <div class="stat-bar">
+                    <div class="bar-label">Stamina</div>
+                    <div class="bar-container">
+                        <div class="bar" id="player-stamina-bar"></div>
+                    </div>
+                    <span id="player-stamina-text">50/50</span>
+                </div>
+            </div>
+        </div>
+
+        <div id="controls-log">
+            <div id="game-log">
+                <p>Pertarungan dimulai!</p>
+            </div>
+            <div id="player-actions">
+                <button id="attack-btn">Serang (10 Stamina)</button>
+                <button id="magic-btn">Sihir (15 Mana)</button>
+                <button id="rest-btn">Istirahat</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

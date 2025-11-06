@@ -1,0 +1,132 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+#game-container {
+    width: 800px;
+    border: 2px solid #333;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+/* Arena */
+#enemy-arena {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    background-color: #ffe0e0; /* Latar belakang musuh */
+    border-bottom: 2px solid #ccc;
+}
+
+#player-arena {
+    padding: 20px;
+    background-color: #e0ffe0; /* Latar belakang player */
+}
+
+#enemy-sprite {
+    text-align: center;
+}
+
+#enemy-image {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+/* UI Statistik */
+#player-ui, #enemy-ui {
+    width: 300px;
+}
+
+.stat-bar {
+    margin-bottom: 10px;
+    display: grid;
+    grid-template-columns: 60px 1fr 50px;
+    align-items: center;
+    gap: 5px;
+}
+
+.bar-label {
+    font-weight: bold;
+}
+
+.bar-container {
+    width: 100%;
+    height: 20px;
+    background-color: #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #ccc;
+}
+
+.bar {
+    height: 100%;
+    transition: width 0.3s ease;
+}
+
+/* Warna Bar */
+#player-hp-bar, #enemy-hp-bar { background-color: #4CAF50; /* Hijau */ }
+#player-mana-bar, #enemy-mana-bar { background-color: #2196F3; /* Biru */ }
+#player-stamina-bar, #enemy-stamina-bar { background-color: #f4b400; /* Kuning */ }
+
+/* Kontrol dan Log */
+#controls-log {
+    display: flex;
+    border-top: 2px solid #ccc;
+}
+
+#game-log {
+    width: 50%;
+    height: 150px;
+    overflow-y: auto;
+    border-right: 1px solid #ccc;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+#game-log p {
+    margin: 0 0 5px 0;
+    border-bottom: 1px dashed #eee;
+    padding-bottom: 5px;
+}
+
+#player-actions {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 80%;
+    padding: 15px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #007BFF;
+    color: white;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
